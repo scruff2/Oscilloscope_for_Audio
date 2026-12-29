@@ -41,3 +41,6 @@ Hold them side by side, press **Align with a clap**, and clap once after a secon
 - Sampling is 48 kHz, so nothing above 24 kHz is visible.
 
 Tests: `node tests/run.js`
+
+## License
+[MIT](LICENSE)
