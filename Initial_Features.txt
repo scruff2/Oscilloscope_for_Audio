@@ -1,0 +1,32 @@
+Display:
+Channel A (Microphone A)
+Channel B (Microphone B)
+Math function, e.g., A+B, A-B, A*B, etc.
+
+Display controls:
+V/div
+time/div
+horizontal position (move the waveform left and right)
+vertical position (move the waveform up and down)
+
+Trigger:
+Trigger source: Channel A
+Trigger source: Channel B
+Level
+Auto
+Single or normal
+
+Functions:
+Save display (waveform with grid and settings).
+
+Markers:
+Position markers (1 or 2 markers) on Channel A
+Position markers (1 or 2 markers) on Channel B
+Display the relationship between the markers, such as frequency, delta time, etc.
+
+Calibration:
+Enable/Disable each of the microphones' calibration, if available. For an example, see the folder "Microphones" within this project's folder.
+
+Auto:
+A button auto configures all the settings and can be undone, i.e., there is an undo button for the auto configure button.
+

@@ -1,0 +1,4 @@
+# Windows needs CRLF in batch files. Calibration files stay exactly as supplied.
+* text=auto
+*.bat text eol=crlf
+Microphones/** -text
