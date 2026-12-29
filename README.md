@@ -1,12 +1,19 @@
 # Audio Oscilloscope
 
 Two-channel oscilloscope for microphones. Double-click **Start Oscilloscope.bat** (needs Python and Chrome or Edge),
-then choose **Connect microphones**. Audio stays on this computer and is never recorded to disk.
+then choose **Connect microphones**. Audio stays on this computer and is saved to disk only when
+you export it.
+
+![Main window: a 1 kHz sine and a 250 Hz square wave above their spectrum, with measurements below and controls on the right](docs/overview.png)
+*Two built-in test signals and their spectrum. The square wave shows only odd harmonics, as it should.*
 
 ## On the display
 - Drag a marker, the trigger level (T, right edge) or a channel's zero line (A/B/M, left edge).
 - Drag anywhere else to move the waveform sideways. The mouse wheel changes time/div.
 - Left/right arrow keys nudge the last marker you used. Hold Shift for bigger steps.
+
+![Two sine waves and their sum, with markers A1 and A2 one period apart and B1 on channel B](docs/markers.png)
+*Markers measure frequency, delay and phase: channel B is 250 µs, or 90°, behind A. The pink trace is A+B.*
 
 ## Measurements and spectrum
 - Vpp, RMS and frequency are measured over what is on screen, or over 0.2 s if the screen shows less. "Freq --" means
@@ -20,6 +27,9 @@ then choose **Connect microphones**. Audio stays on this computer and is never r
   stays. Markers and the CSV use the averaged waveform. Vpp, RMS, frequency and the spectrum still describe the live sound.
 - **Persist** keeps earlier sweeps on screen, dimmed, so a rare glitch stays visible for 1 s, 5 s or until you clear it.
 - Both need a trigger, so they pause while the display rolls. Changing the time or trigger settings starts them over.
+
+![Channel A with faint glitches around a steady sine, and channel B with a smooth averaged line inside a wide band of noise](docs/averaging-persistence.png)
+*A simulated microphone. On A, persistence keeps rare glitches visible. On B, the bright average rises out of the noise.*
 
 ## Exporting data
 - **CSV**: the samples on screen, for A, B and Math, with time in seconds from the trigger.
